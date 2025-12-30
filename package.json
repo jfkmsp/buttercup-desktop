@@ -293,7 +293,7 @@
     "concurrently": "^6.3.0",
     "copy-webpack-plugin": "^7.0.0",
     "css-loader": "^7.1.2",
-    "electron": "^22.0.0",
+    "electron": "^39.2.7",
     "electron-builder": "^24.13.3",
     "elt-react-credit-cards": "^0.0.1",
     "file-loader": "^6.2.0",
